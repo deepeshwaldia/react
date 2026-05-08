@@ -1,0 +1,24 @@
+*{
+  box-sizing: content-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+padding:0;
+margin:0;
+background-color: black;
+
+}
+html,body{
+height:100%;
+width:100%;
+}
+.nav{
+  display: flex;
+  background-color: lightseagreen;
+  justify-content: space-between;
+  align-items: center;
+  padding:10px 20px;
+ color:white;
+}
+.nav2{
+  display:flex;
+  gap:20px;
+}
